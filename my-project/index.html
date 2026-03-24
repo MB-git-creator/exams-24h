@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>INNOMA.VC Clone</title>
+
+  <link rel="stylesheet" href="./src/output.css">
+</head>
+<body class="bg-white text-slate-700">
+  <header class="absolute inset-x-0 top-0 z-50">
+    <div class="mx-auto flex max-w-7xl items-center justify-between px-4 py-4 sm:px-6 lg:px-10">
+      <div class="text-lg font-bold tracking-wide text-white sm:text-xl lg:text-2xl">
+        INNOMA<span class="text-cyan-300">.VC</span>
+      </div>
+
+      <nav class="hidden items-center gap-6 text-sm text-white/90 lg:flex">
+        <a href="#about" class="hover:text-cyan-300">Кто мы?</a>
+        <a href="#services" class="hover:text-cyan-300">Услуги</a>
+        <a href="#accelerator" class="hover:text-cyan-300">Акселератор</a>
+        <a href="#news" class="hover:text-cyan-300">Новости</a>
+      </nav>
+
+      <a href="#contact" class="rounded-md bg-emerald-400 px-4 py-2 text-xs font-semibold text-white shadow sm:px-5 sm:text-sm">
+        Войти
+      </a>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="relative min-h-[420px] overflow-hidden sm:min-h-[520px] md:min-h-[620px] lg:min-h-[720px]">
+    <!-- ВСТАВЬ СВОЁ ФОТО ВМЕСТО # -->
+    <div class="absolute inset-0 bg-cover bg-center" style="background-image: url('#');"></div>
+    <div class="absolute inset-0 bg-cyan-950/65"></div>
+
+    <div class="relative z-10 mx-auto flex min-h-[420px] max-w-7xl items-center px-4 pt-20 sm:min-h-[520px] sm:px-6 md:min-h-[620px] lg:min-h-[720px] lg:px-10">
+      <div class="max-w-4xl text-white">
+        <h1 class="text-2xl font-extrabold uppercase leading-tight sm:text-3xl md:text-4xl lg:text-6xl">
+          Запустите <br>
+          <span class="inline-block bg-emerald-400 px-2 py-1 sm:px-3">технологический IT-бизнес</span>
+          <br>
+          на международных рынках
+        </h1>
+        <p class="mt-3 text-sm text-white/90 sm:text-base md:text-lg lg:mt-5 lg:text-2xl">
+          Открыт набор заявок на акселератор
+        </p>
+        <a href="#contact" class="mt-6 inline-block rounded-md bg-blue-500 px-5 py-3 text-sm font-semibold text-white shadow hover:bg-blue-600 sm:px-6 sm:text-base">
+          Подать заявку
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services" class="mx-auto max-w-7xl px-4 py-14 sm:px-6 sm:py-16 lg:px-10 lg:py-24">
+    <h2 class="text-2xl font-bold text-sky-700 sm:text-3xl lg:text-4xl">Наши услуги</h2>
+
+    <div class="mt-10 grid gap-12 lg:mt-16 lg:grid-cols-2 lg:gap-16">
+      <div class="grid items-center gap-6 md:grid-cols-2">
+        <div>
+          <h3 class="text-lg font-bold text-sky-700 sm:text-xl lg:text-2xl">Аналитические исследования</h3>
+          <p class="mt-4 text-sm leading-7 text-slate-600 sm:text-base lg:text-lg">
+            Одним из наших ключевых направлений является анализ технологических трендов на международных рынках. Мы проводим анализ на основе публичных исследований и открытых международных источников.
+          </p>
+          <a href="#" class="mt-5 inline-block rounded-md bg-emerald-400 px-5 py-3 text-sm font-semibold text-white hover:bg-emerald-500">
+            Узнать подробнее
+          </a>
+        </div>
+        <div class="flex justify-center">
+          <!-- ВСТАВЬ СВОЮ КАРТИНКУ ВМЕСТО # -->
+          <img src="#" alt="service image" class="h-40 w-40 object-contain sm:h-48 sm:w-48 lg:h-56 lg:w-56">
+        </div>
+      </div>
+
+      <div class="grid items-center gap-6 md:grid-cols-2">
+        <div class="order-2 md:order-1 flex justify-center">
+          <!-- ВСТАВЬ СВОЮ КАРТИНКУ ВМЕСТО # -->
+          <img src="#" alt="service image" class="h-40 w-40 object-contain sm:h-48 sm:w-48 lg:h-56 lg:w-56">
+        </div>
+        <div class="order-1 md:order-2">
+          <h3 class="text-lg font-bold text-sky-700 sm:text-xl lg:text-2xl">Онлайн акселератор для IT бизнеса</h3>
+          <p class="mt-4 text-sm leading-7 text-slate-600 sm:text-base lg:text-lg">
+            Онлайн программа акселерации IT бизнеса позволит вашей команде открыть новые горизонты и возможности для бизнеса на глобальных рынках.
+          </p>
+          <a href="#" class="mt-5 inline-block rounded-md bg-emerald-400 px-5 py-3 text-sm font-semibold text-white hover:bg-emerald-500">
+            Узнать подробнее
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOR WHO -->
+  <section class="mx-auto max-w-7xl px-4 pb-14 sm:px-6 sm:pb-16 lg:px-10 lg:pb-20">
+    <h2 class="text-2xl font-bold text-sky-700 sm:text-3xl lg:text-4xl">Для кого мы?</h2>
+
+    <div class="mt-8 grid gap-5 sm:mt-10 md:grid-cols-3">
+      <div class="rounded-2xl border border-slate-200 bg-white p-6 text-center shadow-sm sm:p-8">
+        <div class="text-4xl font-extrabold text-cyan-300 sm:text-5xl">01</div>
+        <h3 class="mt-3 text-base font-bold sm:text-lg">IT проекты на стадии идеи</h3>
+        <p class="mt-3 text-sm leading-6 text-slate-500">Для стартапов, которые планируют привлечь международные инвестиции, протестировать спрос и запустить продукт.</p>
+      </div>
+      <div class="rounded-2xl border border-slate-200 bg-white p-6 text-center shadow-sm sm:p-8">
+        <div class="text-4xl font-extrabold text-cyan-300 sm:text-5xl">02</div>
+        <h3 class="mt-3 text-base font-bold sm:text-lg">Инновационный бизнес</h3>
+        <p class="mt-3 text-sm leading-6 text-slate-500">Для уже работающего технологического бизнеса, который хочет найти новые рынки сбыта и масштабироваться.</p>
+      </div>
+      <div class="rounded-2xl border border-slate-200 bg-white p-6 text-center shadow-sm sm:p-8">
+        <div class="text-4xl font-extrabold text-cyan-300 sm:text-5xl">03</div>
+        <h3 class="mt-3 text-base font-bold sm:text-lg">Корпорации</h3>
+        <p class="mt-3 text-sm leading-6 text-slate-500">Для компаний, которые хотят внедрять инновации и запускать технологические продукты на новых рынках.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="relative overflow-hidden py-14 sm:py-16 lg:py-24">
+    <!-- ВСТАВЬ СВОЁ ФОТО ВМЕСТО # -->
+    <div class="absolute inset-0 bg-cover bg-center" style="background-image: url('#');"></div>
+    <div class="absolute inset-0 bg-slate-900/65"></div>
+
+    <div class="relative z-10 mx-auto max-w-7xl px-4 text-center text-white sm:px-6 lg:px-10">
+      <h2 class="text-xl font-extrabold uppercase leading-tight sm:text-2xl md:text-3xl lg:text-5xl">
+        Научитесь исследовать иностранные рынки <br class="hidden sm:block">
+        и откройте новые возможности для своего бизнеса
+      </h2>
+      <p class="mx-auto mt-4 max-w-4xl text-sm text-white/90 sm:text-base lg:text-lg">
+        Наша команда поможет вам изучить рынки Ближнего Востока, Азии, Латинской Америки и Африки.
+      </p>
+      <a href="#contact" class="mt-6 inline-block rounded-md bg-blue-500 px-5 py-3 text-sm font-semibold text-white hover:bg-blue-600 sm:px-6">
+        Получить консультацию
+      </a>
+    </div>
+  </section>
+
+  <!-- MARKETS -->
+  <section class="mx-auto max-w-7xl px-4 py-14 sm:px-6 sm:py-16 lg:px-10 lg:py-24">
+    <h2 class="text-2xl font-bold text-sky-700 sm:text-3xl lg:text-4xl">С какими рынками мы работаем?</h2>
+
+    <div class="mt-8 flex flex-wrap gap-2 rounded-xl bg-slate-100 p-2 text-xs font-semibold text-slate-600 sm:text-sm">
+      <button class="rounded-lg bg-sky-100 px-4 py-2 text-sky-700">Ближний восток</button>
+      <button class="rounded-lg px-4 py-2">Азия</button>
+      <button class="rounded-lg px-4 py-2">Латинская Америка</button>
+      <button class="rounded-lg px-4 py-2">Африка</button>
+    </div>
+
+    <div class="mt-8 grid gap-6 lg:grid-cols-2">
+      <div class="rounded-3xl bg-slate-50 p-6 shadow-sm sm:p-8 lg:p-10">
+        <h3 class="text-2xl font-extrabold uppercase leading-tight text-emerald-500 sm:text-3xl lg:text-4xl">
+          Чем интересен <br>
+          рынок MENA:
+        </h3>
+        <p class="mt-4 text-sm leading-7 text-slate-600 sm:text-base">
+          ОАЭ, Саудовская Аравия, Израиль, Оман, Бахрейн, Катар, Тунис, Йемен, Египет, Алжир.
+        </p>
+        <a href="#" class="mt-5 inline-block rounded-md bg-blue-500 px-5 py-3 text-sm font-semibold text-white hover:bg-blue-600">Выйти на рынок</a>
+      </div>
+
+      <div class="grid grid-cols-2 gap-4">
+        <div class="rounded-2xl bg-slate-50 p-5 text-center shadow-sm sm:p-6">
+          <div class="text-2xl font-extrabold text-sky-700 sm:text-3xl">&gt;5,5</div>
+          <p class="mt-2 text-xs text-slate-500 sm:text-sm">Млрд инвестиций</p>
+        </div>
+        <div class="rounded-2xl bg-slate-50 p-5 text-center shadow-sm sm:p-6">
+          <div class="text-2xl font-extrabold text-sky-700 sm:text-3xl">&gt;300</div>
+          <p class="mt-2 text-xs text-slate-500 sm:text-sm">Акселераторов</p>
+        </div>
+        <div class="rounded-2xl bg-slate-50 p-5 text-center shadow-sm sm:p-6">
+          <div class="text-2xl font-extrabold text-sky-700 sm:text-3xl">73</div>
+          <p class="mt-2 text-xs text-slate-500 sm:text-sm">Венчурных фонда</p>
+        </div>
+        <div class="rounded-2xl bg-blue-500 p-5 text-center text-white shadow-sm sm:p-6">
+          <div class="text-sm font-semibold sm:text-base">Скачать отчет по рынку MENA</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ACCELERATOR -->
+  <section id="accelerator" class="mx-auto max-w-7xl px-4 py-14 sm:px-6 sm:py-16 lg:px-10 lg:py-24">
+    <h2 class="text-2xl font-bold text-sky-700 sm:text-3xl lg:text-4xl">Об акселераторе IT бизнеса</h2>
+    <p class="mt-4 max-w-4xl text-sm leading-7 text-slate-600 sm:text-base">
+      Программа акселератора рассчитана на интенсивный онлайн курс с вебинарами приглашённых экспертов по международным рынкам и разборами ваших идей и проектов.
+    </p>
+
+    <div class="mt-8 grid gap-4 sm:grid-cols-3">
+      <div class="rounded-2xl border border-slate-200 p-6 text-center shadow-sm">
+        <div class="text-4xl font-extrabold text-sky-500">3</div>
+        <p class="mt-2 text-sm text-slate-500">Месяца обучения</p>
+      </div>
+      <div class="rounded-2xl border border-slate-200 p-6 text-center shadow-sm">
+        <div class="text-4xl font-extrabold text-sky-500">🌍</div>
+        <p class="mt-2 text-sm text-slate-500">Приглашённые эксперты</p>
+      </div>
+      <div class="rounded-2xl border border-slate-200 p-6 text-center shadow-sm">
+        <div class="text-4xl font-extrabold text-sky-500">👤</div>
+        <p class="mt-2 text-sm text-slate-500">Персональный менеджер</p>
+      </div>
+    </div>
+
+    <div class="mt-8 overflow-hidden rounded-2xl bg-black">
+      <div class="flex h-56 items-center justify-center sm:h-72 lg:h-96">
+        <button class="flex h-14 w-14 items-center justify-center rounded-full bg-blue-500 text-xl text-white shadow-lg sm:h-16 sm:w-16">▶</button>
+      </div>
+    </div>
+
+    <div class="mt-8 space-y-3">
+      <div class="rounded-xl border border-slate-200 p-4 text-sm font-semibold text-slate-700">Модуль 1 — Тенденции и тренды современного мира</div>
+      <div class="rounded-xl border border-slate-200 p-4 text-sm font-semibold text-slate-700">Модуль 2 — Стартап подход к созданию международного IT продукта</div>
+      <div class="rounded-xl border border-slate-200 p-4 text-sm font-semibold text-slate-700">Модуль 3 — Бизнес моделирование и поиск Product Market Fit</div>
+      <div class="rounded-xl border border-slate-200 p-4 text-sm font-semibold text-slate-700">Модуль 4 — Определение рынка, поиск и исследование ЦА</div>
+      <div class="rounded-xl border border-slate-200 p-4 text-sm font-semibold text-slate-700">Модуль 5 — Что такое MVP и почему это важно</div>
+      <div class="rounded-xl border border-slate-200 p-4 text-sm font-semibold text-slate-700">Модуль 6 — Unit экономика и финансовое моделирование</div>
+      <div class="rounded-xl border border-slate-200 p-4 text-sm font-semibold text-slate-700">Модуль 7 — Что такое дорожная карта продукта</div>
+      <div class="rounded-xl border border-slate-200 p-4 text-sm font-semibold text-slate-700">Модуль 8 — Документы для международных инвесторов</div>
+    </div>
+
+    <a href="#" class="mt-6 inline-block rounded-md bg-blue-500 px-5 py-3 text-sm font-semibold text-white hover:bg-blue-600">Получить полную программу</a>
+  </section>
+
+  <!-- INVESTORS -->
+  <section class="bg-blue-500 py-14 text-white sm:py-16 lg:py-20">
+    <div class="mx-auto grid max-w-7xl gap-8 px-4 sm:px-6 lg:grid-cols-2 lg:px-10">
+      <div>
+        <h2 class="text-2xl font-bold sm:text-3xl lg:text-4xl">Попадите на радары инвесторов и партнеров</h2>
+        <p class="mt-4 text-sm text-white/90 sm:text-base">В результате прохождения обучения мы создадим профили вашей компании на международных скаутинговых площадках.</p>
+        <a href="#contact" class="mt-6 inline-block rounded-md bg-emerald-400 px-5 py-3 text-sm font-semibold text-white hover:bg-emerald-500">Записаться в акселератор</a>
+      </div>
+      <div class="grid grid-cols-2 gap-3 sm:grid-cols-3">
+        <div class="rounded-xl bg-white p-4 text-center text-slate-700 shadow">#</div>
+        <div class="rounded-xl bg-white p-4 text-center text-slate-700 shadow">#</div>
+        <div class="rounded-xl bg-white p-4 text-center text-slate-700 shadow">#</div>
+        <div class="rounded-xl bg-white p-4 text-center text-slate-700 shadow">#</div>
+        <div class="rounded-xl bg-white p-4 text-center text-slate-700 shadow">#</div>
+        <div class="rounded-xl bg-white p-4 text-center text-slate-700 shadow">#</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RESULT -->
+  <section class="mx-auto max-w-7xl px-4 py-14 sm:px-6 sm:py-16 lg:px-10 lg:py-24">
+    <h2 class="text-2xl font-bold text-sky-700 sm:text-3xl lg:text-4xl">Что вы получите в результате?</h2>
+    <div class="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+      <div class="rounded-2xl border p-6 shadow-sm"><div class="text-4xl font-extrabold text-cyan-300">01</div><p class="mt-3 text-sm">Документы по продукту</p></div>
+      <div class="rounded-2xl border p-6 shadow-sm"><div class="text-4xl font-extrabold text-cyan-300">02</div><p class="mt-3 text-sm">Обратная связь от рынка</p></div>
+      <div class="rounded-2xl border p-6 shadow-sm"><div class="text-4xl font-extrabold text-cyan-300">03</div><p class="mt-3 text-sm">Продвижение продукта</p></div>
+      <div class="rounded-2xl border p-6 shadow-sm"><div class="text-4xl font-extrabold text-cyan-300">04</div><p class="mt-3 text-sm">Подписка на отчёты</p></div>
+      <div class="rounded-2xl border p-6 shadow-sm"><div class="text-4xl font-extrabold text-cyan-300">05</div><p class="mt-3 text-sm">Подписка на отчёты</p></div>
+      <div class="rounded-2xl border p-6 shadow-sm"><div class="text-4xl font-extrabold text-cyan-300">06</div><p class="mt-3 text-sm">Подписка на отчёты</p></div>
+    </div>
+  </section>
+
+  <!-- PRICING -->
+  <section class="mx-auto max-w-7xl px-4 pb-14 sm:px-6 sm:pb-16 lg:px-10 lg:pb-24">
+    <h2 class="text-2xl font-bold text-sky-700 sm:text-3xl lg:text-4xl">Стоимость</h2>
+
+    <div class="mt-8 grid gap-6 lg:grid-cols-3">
+      <div class="rounded-3xl border border-slate-200 bg-white p-6 shadow-sm">
+        <h3 class="text-lg font-bold text-slate-800">Анализ международных рынков</h3>
+        <ul class="mt-4 space-y-2 text-sm text-slate-600">
+          <li>1. Анализ конкурентов</li>
+          <li>2. Анализ инвесторов</li>
+          <li>3. Размеры рынка</li>
+          <li>4. Анализ СМИ</li>
+          <li>5. Анализ запросов в сети интернет</li>
+        </ul>
+        <div class="mt-6 text-sm text-slate-500">Стоимость</div>
+        <div class="mt-1 text-2xl font-extrabold text-sky-700">$1 000</div>
+        <a href="#contact" class="mt-6 block rounded-md bg-blue-500 px-5 py-3 text-center text-sm font-semibold text-white hover:bg-blue-600">Оставить заявку</a>
+      </div>
+
+      <div class="rounded-3xl border border-slate-200 bg-white p-6 shadow-sm">
+        <h3 class="text-lg font-bold text-slate-800">Упаковка стартапа под локальные рынки</h3>
+        <ul class="mt-4 space-y-2 text-sm text-slate-600">
+          <li>1. Анализ локального рынка</li>
+          <li>2. Бизнес-план</li>
+          <li>3. Питч-презентация</li>
+          <li>4. Финансовый план</li>
+          <li>5. Проведение кастдева</li>
+        </ul>
+        <div class="mt-6 text-sm text-slate-500">Стоимость</div>
+        <div class="mt-1 text-2xl font-extrabold text-sky-700">$1 000</div>
+        <a href="#contact" class="mt-6 block rounded-md bg-blue-500 px-5 py-3 text-center text-sm font-semibold text-white hover:bg-blue-600">Оставить заявку</a>
+      </div>
+
+      <div class="rounded-3xl border border-slate-200 bg-white p-6 shadow-sm">
+        <h3 class="text-lg font-bold text-slate-800">Акселератор вашего бизнеса</h3>
+        <ul class="mt-4 space-y-2 text-sm text-slate-600">
+          <li>1. Онлайн доступ к курсам</li>
+          <li>2. Документы для бизнеса</li>
+          <li>3. Питч-презентация</li>
+          <li>4. Демо день</li>
+          <li>5. Продвижение по результатам</li>
+        </ul>
+        <div class="mt-6 text-sm text-slate-500">Стоимость</div>
+        <div class="mt-1 text-2xl font-extrabold text-sky-700">$1 000</div>
+        <a href="#contact" class="mt-6 block rounded-md bg-blue-500 px-5 py-3 text-center text-sm font-semibold text-white hover:bg-blue-600">Оставить заявку</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="mx-auto max-w-7xl px-4 py-14 sm:px-6 sm:py-16 lg:px-10 lg:py-24">
+    <h2 class="text-2xl font-bold text-sky-700 sm:text-3xl lg:text-4xl">Кто мы?</h2>
+
+    <div class="mt-8 grid gap-8 lg:grid-cols-2 lg:items-center">
+      <div class="rounded-3xl bg-slate-50 p-6 shadow-sm sm:p-8">
+        <!-- ВСТАВЬ СВОЮ КАРТИНКУ ВМЕСТО # -->
+        <img src="#" alt="dashboard" class="w-full rounded-2xl object-cover">
+      </div>
+      <div>
+        <p class="text-sm leading-7 text-slate-600 sm:text-base lg:text-lg">
+          INNOMA.VC — международное аналитическое агентство по запуску IT бизнеса на локальных рынках регионов Азии, Ближнего Востока, Латинской Америки и Африки.
+        </p>
+      </div>
+    </div>
+
+    <div class="mt-8 rounded-3xl border border-slate-200 bg-white p-6 shadow-sm sm:p-8 lg:p-10">
+      <div class="grid gap-6 md:grid-cols-[220px_1fr] md:items-center">
+        <div class="mx-auto h-40 w-40 overflow-hidden rounded-full bg-blue-100 sm:h-44 sm:w-44">
+          <!-- ВСТАВЬ СВОЁ ФОТО ВМЕСТО # -->
+          <img src="#" alt="founder" class="h-full w-full object-cover">
+        </div>
+        <div>
+          <p class="text-sm leading-7 text-slate-600 sm:text-base">
+            Всем привет! Меня зовут Роман. Последние 6 лет я являюсь частью инновационной экосистемы СНГ, прошёл путь от проектного менеджера до руководителя продукта.
+          </p>
+          <p class="mt-4 font-semibold text-slate-800">Роман Гайн</p>
+          <p class="text-sm text-slate-500">Основатель INNOMA.VC</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERTS -->
+  <section class="mx-auto max-w-7xl px-4 pb-14 sm:px-6 sm:pb-16 lg:px-10 lg:pb-24">
+    <h2 class="text-2xl font-bold text-sky-700 sm:text-3xl lg:text-4xl">Эксперты и трекеры программы</h2>
+
+    <div class="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+      <div class="text-center">
+        <div class="mx-auto h-28 w-28 overflow-hidden rounded-full bg-slate-100 sm:h-32 sm:w-32"><img src="#" alt="expert" class="h-full w-full object-cover"></div>
+        <p class="mt-3 font-semibold">Юрий Ким</p>
+      </div>
+      <div class="text-center">
+        <div class="mx-auto h-28 w-28 overflow-hidden rounded-full bg-slate-100 sm:h-32 sm:w-32"><img src="#" alt="expert" class="h-full w-full object-cover"></div>
+        <p class="mt-3 font-semibold">Эшли Абрамс</p>
+      </div>
+      <div class="text-center">
+        <div class="mx-auto h-28 w-28 overflow-hidden rounded-full bg-slate-100 sm:h-32 sm:w-32"><img src="#" alt="expert" class="h-full w-full object-cover"></div>
+        <p class="mt-3 font-semibold">Фатими Юсуф</p>
+      </div>
+      <div class="text-center">
+        <div class="mx-auto h-28 w-28 overflow-hidden rounded-full bg-slate-100 sm:h-32 sm:w-32"><img src="#" alt="expert" class="h-full w-full object-cover"></div>
+        <p class="mt-3 font-semibold">Майкл Донован</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- PARTNERS -->
+  <section class="mx-auto max-w-7xl px-4 pb-14 sm:px-6 sm:pb-16 lg:px-10 lg:pb-24">
+    <h2 class="text-2xl font-bold text-sky-700 sm:text-3xl lg:text-4xl">Наши партнёры</h2>
+    <div class="mt-8 grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-6">
+      <div class="rounded-xl border p-4 text-center shadow-sm">#</div>
+      <div class="rounded-xl border p-4 text-center shadow-sm">#</div>
+      <div class="rounded-xl border p-4 text-center shadow-sm">#</div>
+      <div class="rounded-xl border p-4 text-center shadow-sm">#</div>
+      <div class="rounded-xl border p-4 text-center shadow-sm">#</div>
+      <div class="rounded-xl border p-4 text-center shadow-sm">#</div>
+    </div>
+  </section>
+
+  <!-- COMMUNITY CTA -->
+  <section class="relative overflow-hidden py-14 sm:py-16 lg:py-24">
+    <!-- ВСТАВЬ СВОЁ ФОТО ВМЕСТО # -->
+    <div class="absolute inset-0 bg-cover bg-center" style="background-image: url('#');"></div>
+    <div class="absolute inset-0 bg-slate-900/65"></div>
+
+    <div class="relative z-10 mx-auto max-w-7xl px-4 text-center text-white sm:px-6 lg:px-10">
+      <h2 class="text-xl font-bold sm:text-2xl lg:text-4xl">Мы создаём международное сообщество экспертов и партнёров</h2>
+      <p class="mx-auto mt-4 max-w-3xl text-sm text-white/90 sm:text-base">Если вы или ваш бизнес может быть полезен IT-командам при выходе на международные рынки — приглашаем стать нашим партнёром.</p>
+      <a href="#contact" class="mt-6 inline-block rounded-md bg-blue-500 px-5 py-3 text-sm font-semibold text-white hover:bg-blue-600">Стать партнёром</a>
+    </div>
+  </section>
+
+  <!-- NEWS -->
+  <section id="news" class="mx-auto max-w-7xl px-4 py-14 sm:px-6 sm:py-16 lg:px-10 lg:py-24">
+    <h2 class="text-2xl font-bold text-sky-700 sm:text-3xl lg:text-4xl">Мероприятия и события</h2>
+
+    <div class="mt-8 grid gap-6 md:grid-cols-3">
+      <div class="overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm">
+        <img src="#" alt="news" class="h-40 w-full object-cover">
+        <div class="p-5">
+          <h3 class="font-bold">Новый отчёт по MENA</h3>
+          <p class="mt-2 text-sm text-slate-500">Аналитический отчёт по рынкам Ближнего Востока.</p>
+        </div>
+      </div>
+      <div class="overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm">
+        <img src="#" alt="news" class="h-40 w-full object-cover">
+        <div class="p-5">
+          <h3 class="font-bold">Вебинар по особенностям рынков</h3>
+          <p class="mt-2 text-sm text-slate-500">Поговорим с экспертами рынков в формате дискуссии.</p>
+        </div>
+      </div>
+      <div class="overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm">
+        <img src="#" alt="news" class="h-40 w-full object-cover">
+        <div class="p-5">
+          <h3 class="font-bold">Metaventures Bangkok</h3>
+          <p class="mt-2 text-sm text-slate-500">Ещё одно событие для международного рынка.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="bg-blue-500 py-14 text-white sm:py-16 lg:py-20">
+    <div class="mx-auto grid max-w-7xl gap-8 px-4 sm:px-6 lg:grid-cols-2 lg:px-10">
+      <div>
+        <h2 class="text-2xl font-bold sm:text-3xl lg:text-4xl">Остались вопросы?</h2>
+        <p class="mt-4 text-sm text-white/90 sm:text-base">Оставьте заявку и наша команда свяжется с вами.</p>
+
+        <div class="mt-6 flex flex-wrap gap-4 text-sm">
+          <a href="#" class="rounded-full bg-white/10 px-4 py-2">Telegram</a>
+          <a href="#" class="rounded-full bg-white/10 px-4 py-2">Whatsapp</a>
+        </div>
+      </div>
+
+      <form class="rounded-3xl bg-white p-5 text-slate-700 shadow-lg sm:p-6 lg:p-8">
+        <div class="space-y-4">
+          <input type="text" placeholder="Имя" class="w-full rounded-md border border-slate-200 px-4 py-3 outline-none focus:border-blue-500">
+          <input type="email" placeholder="Почта" class="w-full rounded-md border border-slate-200 px-4 py-3 outline-none focus:border-blue-500">
+          <input type="text" placeholder="Телефон" class="w-full rounded-md border border-slate-200 px-4 py-3 outline-none focus:border-blue-500">
+          <button class="w-full rounded-md bg-emerald-400 px-5 py-3 text-sm font-semibold text-white hover:bg-emerald-500">Оставить заявку</button>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="relative overflow-hidden py-10 text-white">
+    <!-- ВСТАВЬ СВОЁ ФОТО ВМЕСТО # -->
+    <div class="absolute inset-0 bg-cover bg-center" style="background-image: url('#');"></div>
+    <div class="absolute inset-0 bg-slate-900/70"></div>
+
+    <div class="relative z-10 mx-auto flex max-w-7xl flex-col gap-4 px-4 sm:px-6 lg:flex-row lg:items-center lg:justify-between lg:px-10">
+      <div class="text-lg font-bold">INNOMA<span class="text-cyan-300">.VC</span></div>
+      <div class="flex flex-wrap gap-4 text-sm text-white/90">
+        <a href="#about">Кто мы?</a>
+        <a href="#services">Услуги</a>
+        <a href="#accelerator">Акселератор</a>
+        <a href="#news">Новости</a>
+      </div>
+      <div class="text-sm text-white/80">Dubai, Single Business Tower 1503, Business Bay</div>
+    </div>
+  </footer>
+
+</body>
+</html>
